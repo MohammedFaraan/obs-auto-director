@@ -37,7 +37,7 @@ DEFAULTS: dict[str, Any] = {
         "brb_message": "We'll be right back",
     },
     "director": {
-        "poll_interval": 1.0,      # s between slide screenshots
+        "poll_interval": 2.0,      # s between slide screenshots
         "screenshot_width": 320,   # px, small is enough for change detection
         "slide_threshold": 10,     # dHash Hamming distance (0..64) that counts as a new slide
         "slide_hold": 6.0,         # s to show full-screen slides after a change
